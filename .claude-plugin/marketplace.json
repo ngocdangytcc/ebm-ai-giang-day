@@ -1,0 +1,16 @@
+{
+  "name": "ebm-ai-giang-day",
+  "description": "Plugin Claude Code phục vụ giảng dạy y học chứng cứ (EBM) có AI hỗ trợ",
+  "owner": {
+    "name": "Trần Ngọc Đăng"
+  },
+  "plugins": [
+    {
+      "name": "quy-trinh-ebm",
+      "source": "./plugins/quy-trinh-ebm",
+      "description": "Quy trình EBM 3 giai đoạn bằng nhóm 5 tác tử (Agent Teams) cho buổi thực hành đánh giá y văn: tìm khuyến cáo + nghiên cứu (PubMed, Consensus, Europe PMC), bảng kiểm chứng GIỮ/SỬA/LOẠI có câu BẪY và cổng duyệt của giảng viên, câu trả lời 150–200 từ gắn ID nguồn, hình tóm tắt cho slide. Ca giả lập; bản phục vụ giảng dạy.",
+      "version": "1.0.0",
+      "category": "education"
+    }
+  ]
+}

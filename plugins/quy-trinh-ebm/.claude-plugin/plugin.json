@@ -1,0 +1,16 @@
+{
+  "name": "quy-trinh-ebm",
+  "version": "1.0.0",
+  "description": "Quy trình EBM 3 giai đoạn bằng nhóm 5 tác tử (Agent Teams) cho buổi thực hành đánh giá y văn: tìm khuyến cáo + nghiên cứu (PubMed, Consensus, Europe PMC), bảng kiểm chứng GIỮ/SỬA/LOẠI có câu BẪY và cổng duyệt của giảng viên, câu trả lời 150–200 từ gắn ID nguồn, hình tóm tắt cho slide. Ca giả lập; bản phục vụ giảng dạy.",
+  "author": {
+    "name": "Trần Ngọc Đăng"
+  },
+  "homepage": "https://github.com/ngocdangytcc/ebm-ai-giang-day",
+  "keywords": [
+    "ebm",
+    "evidence-based-medicine",
+    "y-hoc-chung-cu",
+    "giang-day",
+    "agent-teams"
+  ]
+}
